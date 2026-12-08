@@ -81,7 +81,7 @@
         .col-md-auto.col-lg-12
           .titulo-sexto.color-acento-contenido.mb-3
             h5 Figura 1.
-            span  Ejemplo de distribución de una unidad productiva cunícola
+            span Ejemplo de distribución de una unidad productiva cunícola
       .row.justify-content-center.mb-5(data-aos="fade-right")
         .col-12.bg-color-6.p-4.text-center
           figure.mb-0.d-inline-block
@@ -312,7 +312,7 @@
             img(src="@/assets/curso/temas/t1/icono-lupa.svg", alt="", data-aos="zoom-in", style="width: 100px").mx-auto
         .col-lg-11.mb-0.d-flex.flex-column.justify-content-center.p-3
           p.mb-3 Cada actividad requiere responsable, recursos, duración, fecha prevista y una condición de aceptación. Si la obra se ejecuta con animales en el predio, deben controlarse el ruido, los residuos, la contaminación y los accesos durante la intervención.
-
+      
 
 
 </template>

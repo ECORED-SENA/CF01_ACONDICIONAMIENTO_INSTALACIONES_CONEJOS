@@ -48,7 +48,7 @@
             .row.align-items-center.p-4.p-md-5
               .col-lg-5.order-2
                 figure
-                  img(src='@/assets/curso/temas/t2/tarjeta01_1.png', alt='Espacios y manejo de reproductores cunícolas')
+                  img(src='@/assets/curso/temas/t2/tarjeta01_1.png', alt='')
               .col-lg-7.order-1.mb-3.mb-lg-0
                 h4 Los reproductores
                 p.mb-0 En los reproductores es importante disponer de espacios que permitan realizar el manejo individual, control reproductivo, evaluación de la condición corporal y atención de la hembra durante la gestación y el parto. Las hembras próximas al parto requieren un área adecuada para la instalación del nido y protección de las crías.
@@ -113,7 +113,7 @@
           figure.mb-0(data-aos="zoom-in")
             img.img-fluid(
               src='@/assets/curso/temas/t2/img4.svg',
-              alt='Ilustración de productor sosteniendo un conejo'
+              alt=''
             )
       //- Slideshow
       .bg-full-width.bg-fondo-slider.mb-5
