@@ -87,7 +87,7 @@
           p.mb-3 El programa debe priorizar las <b>barreras físicas, el orden, la limpieza y el manejo adecuado de residuos</b> antes de recurrir al uso de productos químicos.
           p.mb-0 La presencia de plagas debe considerarse también un indicador de las condiciones de manejo de la explotación. Una infestación puede estar relacionada con deficiencias en almacenamiento de alimento, acumulación de estiércol, humedad, residuos o deterioro de las instalaciones. Las medidas de control se adaptan al tipo de plaga, según se detalla a continuación.
       TabsB.color-primario.mb-4(data-aos="fade-right") 
-        .py-4.py-md-5(titulo="Roedores" icono="@/assets/curso/temas/t6/tab01_1.svg")
+        .p-4.py-md-5(titulo="Roedores" icono="@/assets/curso/temas/t6/tab01_1.svg")
           .row.align-items-center.p-4
             .col-md-9.mb-4.mb-md-0
               h4 Roedores
@@ -95,7 +95,7 @@
             .col-md-3
               figure
                 img(src='@/assets/curso/temas/t6/tarjeta01_1.png', alt='')
-        .py-4.py-md-5(titulo="Insectos" icono="@/assets/curso/temas/t6/tab01_2.svg")
+        .p-4.py-md-5(titulo="Insectos" icono="@/assets/curso/temas/t6/tab01_2.svg")
           .row.align-items-center.p-4
             .col-md-9.mb-4.mb-md-0
               h4 Insectos
@@ -103,7 +103,7 @@
             .col-md-3
               figure
                 img(src='@/assets/curso/temas/t6/tarjeta01_2.png', alt='')
-        .py-4.py-md-5(titulo="Aves silvestres" icono="@/assets/curso/temas/t6/tab01_3.svg")
+        .p-4.py-md-5(titulo="Aves silvestres" icono="@/assets/curso/temas/t6/tab01_3.svg")
           .row.align-items-center.p-4
             .col-md-9.mb-4.mb-md-0
               h4 Aves silvestres
@@ -196,7 +196,7 @@
                 alt='',
                 style="object-fit: cover;"
               )  
-      p(data-aos="fade-left") El estiércol puede ser destinado a procesos de compostaje u otros sistemas de aprovechamiento técnicamente adecuados, siempre que se controlen las condiciones del proceso y se evite la contaminación ambiental.
+      p(data-aos="fade-left") El estiércol puede ser destinado a procesos de <b>compostaje u otros sistemas de aprovechamiento técnicamente adecuados</b>, siempre que se controlen las condiciones del proceso y se evite la contaminación ambiental.
       p(data-aos="fade-left") El área de almacenamiento temporal debe estar definida, organizada y ubicada de manera que reduzca el riesgo de contacto con agua de consumo, alimento y áreas de alojamiento.
       //- Título nivel 3 - Imagen
       .titulo-tercer-nivel.mb-5.mt-3(data-aos="fade-right")

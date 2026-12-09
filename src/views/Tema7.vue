@@ -191,7 +191,7 @@
       //- Título nivel 3 - Imagen
       p(data-aos="fade-left") Las condiciones térmicas adversas pueden afectar directamente el bienestar de los conejos.
       TabsB.color-primario.mb-4(data-aos="fade-right") 
-        .py-4.py-md-5(titulo="Temperaturas elevadas" icono="@/assets/curso/temas/t7/tab01_1.svg")
+        .p-4.py-md-5(titulo="Temperaturas elevadas" icono="@/assets/curso/temas/t7/tab01_1.svg")
           .row.align-items-center.p-4
             .col-md-7.mb-4.mb-md-0
               h4 Temperaturas elevadas
@@ -199,7 +199,7 @@
             .col-md-5
               figure
                 img(src='@/assets/curso/temas/t7/tarjeta02_1.png', alt='')
-        .py-4.py-md-5(titulo="Temperaturas bajas" icono="@/assets/curso/temas/t7/tab01_2.svg")
+        .p-4.py-md-5(titulo="Temperaturas bajas" icono="@/assets/curso/temas/t7/tab01_2.svg")
           .row.align-items-center.p-4
             .col-md-7.mb-4.mb-md-0
               h4 Temperaturas bajas
@@ -252,10 +252,11 @@
         img.titulo-tercer-nivel__icon(src='@/assets/curso/temas/bg/titulos.svg')
         h3.titulo-tercer-nivel__text.mb-0.px-0.py-2 Contingencia por inundaciones
       //- Título nivel 3 - Imagen
+      p(data-aos="fade-left") Las instalaciones deben disponer de condiciones adecuadas de drenaje y evacuación de aguas.
       .p-4.p-md-5.mb-5.bg-color-5
         .row.justify-content-center.align-items-lg-stretch.g-0(data-aos="fade-right")
           .col-lg-7.d-flex.flex-column.justify-content-center.p-3.p-md-4.order-2.order-lg-1
-            p.mb-3 Las instalaciones deben disponer de condiciones adecuadas de drenaje y evacuación de aguas. Se deben revisar periódicamente:
+            p.mb-3  Se deben revisar periódicamente:
             ul.lista-ul.mb-3.color-vinotinto-custom
               li.d-flex.mb-1
                 i.fas.fa-arrow-right.me-2.mt-1

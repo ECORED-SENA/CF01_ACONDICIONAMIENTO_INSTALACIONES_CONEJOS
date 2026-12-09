@@ -233,7 +233,7 @@
             p(data-aos="fade-left") El acondicionamiento de las instalaciones debe desarrollarse mediante procedimientos previamente establecidos que permitan organizar y controlar las actividades.
       //- Inicio Tabs con imagen
       TabsB.color-primario.mb-4(data-aos="fade-right") 
-        .py-4.py-md-5(titulo="Procedimientos" icono="@/assets/curso/temas/t2/tab01_1.svg")
+        .p-4.py-md-5(titulo="Procedimientos" icono="@/assets/curso/temas/t2/tab01_1.svg")
           .row.align-items-center.p-4
             .col-md-6.mb-4.mb-md-0
               h4 Procedimientos
@@ -241,7 +241,7 @@
             .col-md-6
               figure
                 img(src='@/assets/curso/temas/t2/tarjeta04_1.png', alt='')                
-        .py-4.py-md-5(titulo="Manuales técnicos" icono="@/assets/curso/temas/t2/tab01_2.svg")
+        .p-4.py-md-5(titulo="Manuales técnicos" icono="@/assets/curso/temas/t2/tab01_2.svg")
           .row.align-items-center.p-4
             .col-md-6.mb-4.mb-md-0
               h4 Manuales técnicos
@@ -249,7 +249,7 @@
             .col-md-6
               figure
                 img(src='@/assets/curso/temas/t2/tarjeta04_2.png', alt='')
-        .py-4.py-md-5(titulo="Plan de producción" icono="@/assets/curso/temas/t2/tab01_3.svg")
+        .p-4.py-md-5(titulo="Plan de producción" icono="@/assets/curso/temas/t2/tab01_3.svg")
           .row.align-items-center.p-4
             .col-md-6.mb-4.mb-md-0
               h4 Plan de producción

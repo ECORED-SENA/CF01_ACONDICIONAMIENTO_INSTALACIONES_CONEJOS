@@ -332,7 +332,7 @@
             p.mb-0 Durante estas actividades, el personal debe utilizar los elementos de protección correspondientes y evitar la contaminación del agua y del alimento, así como la exposición de los animales a productos en condiciones de riesgo. La limpieza debe realizarse sin generar humedad prolongada en las áreas de alojamiento y, antes del reingreso de los animales, deben comprobarse las condiciones finales del área, incluidos el secado y la ausencia de residuos del producto cuando el procedimiento lo requiera.
         .col-12.col-md-12.col-lg-4.mb-4.mb-lg-0(data-aos="zoom-in")
           .h-100.d-flex
-            img.img-fluid.rounded-3(src="@/assets/curso/temas/t5/img2.png", alt="", style="width: 100%; height: 100%; object-fit: cover;")
+            img.img-fluid.rounded-3(src="@/assets/curso/temas/t5/img8.png", alt="", style="width: 100%; height: 100%; object-fit: cover;")
         .col-12.col-md-12.col-lg-4.bg-color-6.rounded-4(data-aos="fade-left")
           .h-100.d-flex.align-items-center.p-4
             p.mb-0 El programa de limpieza y desinfección debe incluir comederos, bebederos y todos los componentes de la línea de bebida, como depósitos, tuberías, filtros, válvulas, chupones y puntos de suministro. La frecuencia de estas actividades dependerá del sistema de alojamiento, el número de animales, las condiciones ambientales, el nivel de contaminación, el diseño de las instalaciones y las características de los equipos.

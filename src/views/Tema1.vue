@@ -22,6 +22,7 @@
                 src='@/assets/curso/temas/t1/img1.svg',
                 alt=''
               )
+      p.mt-5(data-aos="fade-left") El alojamiento debe ajustarse a las necesidades de cada etapa y facilitar las labores del personal. La disponibilidad de infraestructura requiere comprobarse junto con su funcionamiento y la respuesta de los animales.
       Separador
       //- Inicio Tema1.1
       .row
@@ -44,7 +45,7 @@
           p.mb-0 Cada etapa plantea exigencias particulares para las instalaciones, como se explica a continuación.
       //- Inicio Tabs con imagen
       TabsB.color-primario.mb-4(data-aos="fade-right") 
-        .py-4.py-md-5(titulo="Etapa reproductiva" icono="@/assets/curso/temas/t1/tab01_1.svg")
+        .p-4.py-md-5(titulo="Etapa reproductiva" icono="@/assets/curso/temas/t1/tab01_1.svg")
           .row.align-items-center.p-4
             .col-md-6.mb-4.mb-md-0
               h4 Etapa reproductiva
@@ -52,7 +53,7 @@
             .col-md-6
               figure
                 img(src='@/assets/curso/temas/t1/tarjeta01_1.png', alt='')                
-        .py-4.py-md-5(titulo="Lactancia" icono="@/assets/curso/temas/t1/tab01_2.svg")
+        .p-4.py-md-5(titulo="Lactancia" icono="@/assets/curso/temas/t1/tab01_2.svg")
           .row.align-items-center.p-4
             .col-md-6.mb-4.mb-md-0
               h4 Lactancia
@@ -60,7 +61,7 @@
             .col-md-6
               figure
                 img(src='@/assets/curso/temas/t1/tarjeta01_2.png', alt='')
-        .py-4.py-md-5(titulo="Engorde" icono="@/assets/curso/temas/t1/tab01_3.svg")
+        .p-4.py-md-5(titulo="Engorde" icono="@/assets/curso/temas/t1/tab01_3.svg")
           .row.align-items-center.p-4
             .col-md-6.mb-4.mb-md-0
               h4 Engorde
@@ -165,9 +166,8 @@
                 .tarjeta.p-4.p-md-5.shadow.rounded-4.mb-4.bg-color-4
                   figure.mb-4
                     img(src='@/assets/curso/temas/bg/icono-tarjetas.svg', alt='', style="width: 72px;")
-                  p.mb-0 La etología permite comprender el comportamiento natural de los conejos y utilizar esta información para diseñar instalaciones que respondan a sus necesidades. Estos animales presentan comportamientos relacionados con la alimentación, exploración, descanso, desplazamiento, acicalamiento, interacción social, reproducción y construcción del nido. Por ello, la infraestructura debe favorecer el desarrollo de estas conductas y evitar situaciones de estrés innecesario.
-                p.mb-3 En este contexto, el bienestar animal comprende el estado físico y mental del conejo en relación con las condiciones en las que vive y se maneja. Una instalación adecuada contribuye a su bienestar cuando proporciona protección, comodidad, alimentación, agua suficiente, higiene, seguridad y condiciones ambientales apropiadas.
-                p.mb-0 Cada etapa plantea exigencias particulares para las instalaciones, como se explica a continuación.
+                  p.mb-3 La etología permite comprender el comportamiento natural de los conejos y utilizar esta información para diseñar instalaciones que respondan a sus necesidades. Estos animales presentan comportamientos relacionados con la alimentación, exploración, descanso, desplazamiento, acicalamiento, interacción social, reproducción y construcción del nido. Por ello, la infraestructura debe favorecer el desarrollo de estas conductas y evitar situaciones de estrés innecesario.
+                  p.mb-0 En este contexto, el bienestar animal comprende el estado físico y mental del conejo en relación con las condiciones en las que vive y se maneja. Una instalación adecuada contribuye a su bienestar cuando proporciona protección, comodidad, alimentación, agua suficiente, higiene, seguridad y condiciones ambientales apropiadas.
             p(data-aos="fade-left") Por el contrario, las instalaciones deficientes pueden favorecer lesiones en las extremidades, problemas podales, estrés térmico, contaminación del alimento y del agua, dificultades de desplazamiento y aumento de enfermedades. Por esta razón, durante el acondicionamiento de la unidad cunícola se deben considerar los siguientes aspectos:
             //- Inicio Tarjetas
             .row.justify-content-center(data-aos="fade-right")
@@ -218,7 +218,7 @@
           .tarjeta.p-4.p-md-5.shadow.rounded-4.mb-4.bg-color-7
             figure.mb-4
               img(src='@/assets/curso/temas/bg/icono-tarjetas.svg', alt='', style="width: 72px;")
-            p.mb-0 Los conejos son sensibles a las temperaturas elevadas y pueden presentar disminución del consumo de alimento, alteraciones reproductivas, reducción del crecimiento y estrés térmico cuando las condiciones ambientales son desfavorables.
+            p.mb-3 Los conejos son sensibles a las temperaturas elevadas y pueden presentar disminución del consumo de alimento, alteraciones reproductivas, reducción del crecimiento y estrés térmico cuando las condiciones ambientales son desfavorables.
             p Por esta razón, las instalaciones ubicadas en zonas cálidas deben favorecer la ventilación natural, proporcionar sombra y reducir la incidencia directa de la radiación solar. En regiones frías deben disminuir las pérdidas excesivas de calor, evitando al mismo tiempo una ventilación insuficiente.
           p.mb-3 Además de la temperatura, otros factores ambientales condicionan el diseño y el funcionamiento de la instalación cunícola.          
         .col-lg-3.mb-4.mb-lg-0.d-flex

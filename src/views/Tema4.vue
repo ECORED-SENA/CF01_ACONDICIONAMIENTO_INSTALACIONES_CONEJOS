@@ -72,7 +72,7 @@
               p Debe estar conformado, según las características de la explotación, por elementos como fuente de abastecimiento, tanque de almacenamiento, tuberías, válvulas, conexiones, filtros y sistemas de distribución. Las tuberías deben protegerse frente a daños, contaminación y exposición excesiva a condiciones ambientales que puedan deteriorarlas.
       .p-4.p-md-5.mb-5.bg-color-5
         .row.justify-content-center.align-items-lg-stretch.g-0(data-aos="fade-right")
-          .col-lg-7.d-flex.flex-column.justify-content-center.p-4.order-2.order-lg-2
+          .col-lg-7.d-flex.flex-column.justify-content-center.p-3.p-md-4.order-2.order-lg-2
             p.mb-3 El sistema debe revisarse periódicamente para detectar:
             ul.lista-ul.mb-0.color-vinotinto-custom
               li.d-flex.mb-1
@@ -96,8 +96,8 @@
               li.d-flex.mb-0
                 i.fas.fa-arrow-right.me-2.mt-1
                 span Contaminación del agua.
-          .col-lg-5.d-flex.order-1.order-lg-1
-            figure.mb-0.w-100.h-100(style="max-height: 320px;")
+          .col-lg-5.d-flex.order-1.order-lg-1.mb-3.mb-lg-0
+            figure.mb-0.w-100.h-100.img-match-text
               img.w-100.h-100.rounded-3(
                 src='@/assets/curso/temas/t4/img4.png',
                 alt='',
@@ -118,7 +118,7 @@
               p.mb-0 Cuando la explotación utilice gas para calentadores, equipos de apoyo u otras actividades autorizadas, las instalaciones deben cumplir las condiciones técnicas y de seguridad correspondientes.
       .p-4.p-md-5.mb-5.bg-color-5
         .row.justify-content-center.align-items-lg-stretch.g-0(data-aos="fade-right")
-          .col-lg-7.d-flex.flex-column.justify-content-center.p-4.order-2.order-lg-2
+          .col-lg-7.d-flex.flex-column.justify-content-center.p-3.p-md-4.order-2.order-lg-2
             p.mb-3 Para garantizar su funcionamiento seguro, se deben considerar los siguientes aspectos:
             ul.lista-ul.mb-0.color-vinotinto-custom
               li.d-flex.mb-1
@@ -141,8 +141,8 @@
                 span
                   strong Manejo de fugas o daños:
                   |  se debe suspender el uso del sistema y aplicar el procedimiento de seguridad establecido.
-          .col-lg-5.d-flex.order-1.order-lg-1
-            figure.mb-0.w-100.h-100(style="max-height: 320px;")
+          .col-lg-5.d-flex.order-1.order-lg-1.mb-3.mb-lg-0
+            figure.mb-0.w-100.h-100.img-match-text
               img.w-100.h-100.rounded-3(
                 src='@/assets/curso/temas/t4/img5.png',
                 alt='',
@@ -265,7 +265,7 @@
       p(data-aos="fade-left") La instalación de los equipos debe atender cuatro criterios complementarios.
       //- Inicio Tabs con imagen
       TabsB.color-primario.mb-4(data-aos="fade-right") 
-        .py-4.py-md-5(titulo="Capacidad" icono="@/assets/curso/temas/t4/tab01_1.svg")
+        .p-4.py-md-5(titulo="Capacidad" icono="@/assets/curso/temas/t4/tab01_1.svg")
           .row.align-items-center.p-4
             .col-md-6.mb-4.mb-md-0
               h4 Capacidad
@@ -273,7 +273,7 @@
             .col-md-6
               figure
                 img(src='@/assets/curso/temas/t4/tarjeta01_1.png', alt='')
-        .py-4.py-md-5(titulo="Altura" icono="@/assets/curso/temas/t4/tab01_1.svg")
+        .p-4.py-md-5(titulo="Altura" icono="@/assets/curso/temas/t4/tab01_1.svg")
           .row.align-items-center.p-4
             .col-md-6.mb-4.mb-md-0
               h4 Altura
@@ -281,7 +281,7 @@
             .col-md-6
               figure
                 img(src='@/assets/curso/temas/t4/tarjeta01_2.png', alt='')
-        .py-4.py-md-5(titulo="Ubicación" icono="@/assets/curso/temas/t4/tab01_1.svg")
+        .p-4.py-md-5(titulo="Ubicación" icono="@/assets/curso/temas/t4/tab01_1.svg")
           .row.align-items-center.p-4
             .col-md-6.mb-4.mb-md-0
               h4 Ubicación
@@ -289,7 +289,7 @@
             .col-md-6
               figure
                 img(src='@/assets/curso/temas/t4/tarjeta01_3.png', alt='')
-        .py-4.py-md-5(titulo="Distribución" icono="@/assets/curso/temas/t4/tab01_1.svg")
+        .p-4.py-md-5(titulo="Distribución" icono="@/assets/curso/temas/t4/tab01_1.svg")
           .row.align-items-center.p-4
             .col-md-6.mb-4.mb-md-0
               h4 Distribución
